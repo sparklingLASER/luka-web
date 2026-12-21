@@ -275,9 +275,9 @@ export default function HomePage() {
             <div>
               <p className={styles.locationName}>〒100-8111 東京都千代田区千代田１−１
                 (皇居周り)</p>
-              <p className={styles.bodyCopy}>その他の場所は要相談です。</p>
+              <p className={styles.bodyCopy}></p>
               <p className={styles.note}>
-                皇居周辺以外のスポットは要相談です。場所により別途交通費を頂戴します。
+                
               </p>
             </div>
           </div>
